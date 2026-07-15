@@ -1,7 +1,7 @@
 [versions]
 kotlinx-io = "0.9.0"
 agp = "9.2.1"
-kotlin = "2.3.21"
+kotlin = "2.4.10"
 mavenPublish = "0.36.0"
 
 [libraries]
